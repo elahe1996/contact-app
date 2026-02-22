@@ -43,7 +43,7 @@ function ContactsList({
           ))}
         </ul>
       ) : (
-        <p className={styles.massage}>No Contacts Yet!</p>
+        <p className={styles.message}>No Contacts Yet!</p>
       )}
     </div>
   );

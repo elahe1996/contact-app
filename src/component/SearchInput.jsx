@@ -13,3 +13,4 @@ function SearchInput({ value, onChange, placeholder = "search..." }) {
 }
 
 export default SearchInput;
+ 
